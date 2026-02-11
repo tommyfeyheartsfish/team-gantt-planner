@@ -1,0 +1,5 @@
+{
+  "name": "TeamGantt - Project Planner",
+  "description": "A full-stack style React application for team project planning with interactive Gantt timeline, task management, and team collaboration features.",
+  "requestFramePermissions": []
+}
